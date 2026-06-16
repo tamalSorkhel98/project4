@@ -1,0 +1,818 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    font-size: 1.5rem;
+}
+main.project1{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    gap: .5rem;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(4,1fr);
+    padding: .5rem;
+}
+ .box{
+    background-color: antiquewhite;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: .5rem;
+ }
+
+ .b1{
+    grid-row: 1/3 ;
+    grid-column: 1/2;
+    background: url("./card1.avif");
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+ }
+ .b1 .top{
+    height: 30px;
+    width: 30px;
+    background-color: black;
+    border-radius: 50%;
+ }
+ .b1 .bottom{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+ }
+ .b1 .bottom .btm-span{
+    display: flex;
+    background-color: rgb(26, 26, 26);
+    font-size: .7rem;
+    gap: 5px;
+    align-items: center;
+    border-radius: 10px;
+    padding: 5px;
+    color: white;
+ }
+ .b1 .bottom .btm-span .icon{
+    height: 30px;
+    width: 30px;
+    background-color: yellow;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+ }
+ .b1 .bottom span p{
+    font-size: .3rem;
+ }
+ .b3{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: .5rem;
+ }
+ .b3 .middle h1{
+   font-weight: 100;
+ }
+ .b3 .middle p, .b3 .top p{
+   font-weight: bolder;
+ }
+ .b3 .bottom .line{
+   height: 10px;
+   background-color: red;
+   border-radius: 5px;
+ }
+ .b4{
+    grid-column: 4/5;
+    grid-row: 1/3 ;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+ }
+ .b4 .top{
+   display: flex;
+   gap: 5px;
+   font-size: .5rem;
+   font-weight: bolder;
+ }
+ .b4 .middle{
+   font-size: .55rem;
+ }
+ .b4 .bottom{
+   font-size: .5rem;
+   font-weight: bold;
+   width: 100%;
+   background-color: rgb(247, 142, 90);
+   height: 20%;
+   padding: 10px;
+   border-radius: 10px;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+ }
+ .b4 .bottom .location{
+   display: flex;
+   gap: 5px;
+ }
+ .b4 .bottom .location .icon{
+   height: 20px;
+   width: 20px;
+   border-radius: 50%;
+   background-color: black;
+ }
+ .b5{
+    grid-column: 1/2;
+    grid-row: 3/4;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: .5rem;
+    background-color: white;
+ }
+ .b5 .top{
+   font-size: .4rem;
+ }
+ .b5 .bottom{
+   display: flex;
+   gap: 5px;
+ }
+ .b5 .bottom .icon{
+   height: 30px;
+   width: 30px;
+   border-radius: 50%;
+   background-color: black;
+ }
+ .b5 .bottom p{
+   font-weight: bolder;
+ }
+ .b6{
+    grid-column: 2/4;
+    grid-row: 2/4;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(255, 255, 177);
+ }
+ .b7{
+    grid-column: 1/3;
+    grid-row: 4/5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    font-size: .5rem;
+    background-color: rgb(247, 142, 90);
+ }
+ .b7 .left, .b7 .right{
+   height: 90%;
+ }
+ .b7 .left{
+   background-color: black;
+    width: 40%;
+    border-radius: 15px;
+    overflow: hidden;
+ }
+ .b7 .left img{
+   height: 100%;
+   width: 100%;
+   object-fit: cover;
+ }
+ .b7 .right{
+   
+    width: 60%;
+ }
+ .b7 .right {
+   display: flex;
+   flex-direction:column ;
+   justify-content: space-between;
+ }
+ .b7 .right .bottom{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+ }
+ .b8{
+   background: url('./card9.avif');
+   background-repeat: no-repeat;
+   background-position:top;
+ }
+ .b9{
+    grid-column: 4/5;
+    grid-row: 3/5;
+    background-color: rgb(247, 142, 90);
+    font-weight: bolder;
+    position: relative;
+ }
+ 
+ .b9 .top{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   font-size: .5rem;
+   margin-top: 5px;
+   height: 10%;
+ }
+ .b9 .top .left{
+   display: flex;
+   align-items: center;
+   gap: 10px;
+ }
+ .b9 .top .left .logo{
+   height: 30px;
+   width: 30px;
+   border-radius: 50%;
+   background-color: black;
+ }
+ .b9 .center{
+  
+   height: 80%;
+   background: url('./card8.webp');
+   background-repeat: no-repeat;
+   background-position: right top;
+   margin-top: 10px;
+   border-radius: 1rem;
+   font-size: .5rem;
+   color: white;
+   display: flex;
+   flex-direction: column;
+   justify-content: flex-end;
+   padding: 15px;
+ }
+ .b9 .center button{
+   width: 30%;
+   border-radius: 10px;
+   border: none;
+   background-color: yellow;
+   padding: 5px 10px;
+ }
+ .b2{
+    background-color: yellow;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    
+ }
+ .b2 .middle{
+    padding-left: 17%;
+    font-size: .5rem;
+    top: 30%;
+    left: 15%;
+   
+ }
+ .b2 .bottom{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+ }
+ .b2 .bottom button{
+    font-size: .5rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding:5px 10px;
+ }
+ .b2 .bottom button .right{
+    display: flex;
+    flex-direction: column;
+ }
+ .b2 .bottom button .right span:nth-child(1){
+    font-size: .3rem;
+ }
+ /* project2 */
+ .project2{
+   color: white;
+   background-color: rgb(13, 13, 13);
+   padding: 1px;
+   height: 100%;
+   width: 100%;
+   display: grid;
+   grid-template-columns: repeat(5,1fr);
+   grid-template-rows: repeat(6,1fr);
+   gap: 5px;
+   grid-template-areas:
+    "box1 box1 box2 box3 box4"
+    "box1 box1 box2 box3 box5"
+    "box6 box7 box8 box8 box5"
+    "box6 box7 box8 box8 box9"
+    "box10 box10 box10 box11 box11"
+    "box10 box10 box10 box11 box11";
+ }
+ .project2 p{
+ color: rgb(171, 171, 171); 
+ 
+ }
+ .project2 .box{
+   border: 5px solid black;
+   background-color: rgb(25, 25, 25);
+   padding: 1rem;
+   font-size: .5rem;
+ }
+ .project2 .box1{
+   grid-area:box1;
+   display: flex;
+   
+   flex-direction: column;
+   justify-content: space-evenly;
+ }
+ .project2 .box1 .top{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+ }
+ .project2 .box1 .top img{
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+ }
+ .project2 .box1 .top .name h4{
+  margin-bottom: 5px;
+ }
+ .project2 .box1 p{
+  
+ }
+  .project2 .box2{
+   grid-area:box2;
+   background: url(./project2Img2.jpg);
+   background-position: center ;
+   background-repeat: no-repeat;
+   background-size: cover;
+ }
+  .project2 .box3{
+   grid-area:box3;
+   background: url("./project2Img3.jpg");
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+ }
+  .project2 .box4{
+   grid-area:box4;
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   gap: 5px;
+   background-color: transparent;
+   border-radius: 0;
+   border: none;
+ }
+  .project2 .box4 .icon{
+    border: 5px solid black;
+   background-color: rgb(25, 25, 25);
+   padding: 1rem;
+    height: 50px;
+    width: 50px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .project2 .box5{
+   grid-area:box5;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   position: relative;
+   
+ }
+ .project2 .box5 h3{
+  font-size: .7rem;
+  margin-top: 10px;
+ }
+ .project2 .box5 .bottom{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: .8rem;
+  border: 1px solid rgb(97, 97, 97);
+    height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 5%;
+  right: 4.5%;
+  
+ }
+ .project2 .box5 .bottom i{
+
+ }
+  .project2 .box6{
+   grid-area:box6;
+   background: url("./project2mainImage.jpg");
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   
+ }
+  .project2 .box7{
+   grid-area:box7;
+   font-size: .5rem;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+ }
+ .project2 .box7 .bottom{
+  
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+ }
+ .project2 .box7 .bottom .bottom1{
+  display: flex; 
+  gap: 10px;
+ }
+ .project2 .box7 .bottom .bottom2{
+  display: flex;
+  gap: 10px;
+ }
+
+ .project2 .box7 .bottom .icon{
+  
+  font-size: 1.3rem;
+  border: none;
+   background-color: rgb(30, 30, 30);
+   padding: 1rem;
+    height: 50px;
+    width: 50px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+  .project2 .box8{
+   grid-area:box8;
+   background: url('./project2Img4.webp');
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+ }
+  .project2 .box9{
+   grid-area:box9;
+   background: url('./project2Img5-removebg-preview.png');
+   background-position: center;
+   background-size: contain;
+   background-repeat: no-repeat;
+   color: black;
+   font-size: 1rem;
+   position: relative;
+ }
+ .project2 .box9 .icon{
+  height: 30px;
+  width: 30px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 33%;
+  left: 50%;
+  transform: rotate(250deg);
+ }
+ .project2 .box9 img{
+  height: 100%;
+  width: 100%;
+ }
+  .project2 .box10{
+   grid-area:box10;
+   display: flex;
+   gap: 1rem;
+   align-items: center;
+    justify-content: space-evenly;
+ }
+  .project2 .box11{
+   grid-area:box11;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   position: relative;
+ }
+ .project2 .box11 .top{
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+ }
+ .project2 .box11 .bottom{
+  position: absolute;
+  height: 30px;
+  width: 30px;
+  border: 1px solid rgb(88, 88, 88);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  bottom: 10%;
+  right: 5%;
+  font-weight: bolder;
+ }
+ /* project3 */
+
+ .project3{
+  height: 100%;
+  width: 100%;
+  background-color: rgb(254, 248, 241);
+  display: grid;
+  gap: 1rem;
+  padding: .5rem;
+  padding-top: 2rem;
+  grid-template-columns: 50px repeat(10,1fr);
+  grid-template-rows: repeat(4,1fr);
+  grid-template-areas: 
+  "box-1 box-2 box-2 box-2 box-2 box-3 box-3 box-3 box-3 box-3 box-3"
+  "box-1 box-2 box-2 box-2 box-2 box-4 box-4 box-4 box-4 box-5 box-5"
+  "box-1 box-2 box-2 box-2 box-2 box-4 box-4 box-4 box-4 box-5 box-5"
+  "box-1 box-2 box-2 box-2 box-2 box-6 box-6 box-7 box-7 box-7 box-7"
+  ;
+    font-size: .7rem;
+  font-weight: bold;
+ }
+ .project3 .box{
+  border: none;
+ }
+ .project3 .box-1{
+  grid-area: box-1;
+  padding-top: 10rem;
+  background-color: white;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ }
+ .project3 .box-1 nav{
+  height: 100%;
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+ }
+ .project3 .box-1 nav span{
+  transform: rotate(270deg);
+
+ }
+ .project3 .box-2{
+    grid-area: box-2;
+    padding: 0;
+    position: relative;
+    background-color: blueviolet;
+    border: none;
+ }
+ .project3 .box-2 .cover{
+  height: 5%;
+  background-color: none;
+  width: 20%;
+  
+  
+ }
+ .project3 .box-2 .top{
+  background-color: #ffffff;
+  width: fit-content;
+  padding: 10px 25px;
+height: 7%;
+  transform: skewx(-50deg);
+  position: absolute;
+  left: -5.5%;
+  top: -.79%;
+ 
+  /* height: 5%;
+  position: absolute;
+  left: -3%;
+  top: -1%;
+   */
+ }
+ .project3 .box-2 .top span{
+  display: inline-block;
+  transform: skewx(50deg);
+ }
+.project3 .box-2 .center{
+  height: 100%;
+ 
+  border-radius: 20px;
+  width: 100%;
+  color: white;
+  
+}
+.project3 .box-2 .center .circle{
+  position: absolute;
+  top: 4%;
+  height: 50%;
+  width: 100%;
+  margin-top: 1px;
+  background-color: blueviolet;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.project3 .box-2 .center .circle .roundShape{
+  height: 220px;
+  width: 220px;
+  border: 5px solid rgb(255, 255, 255);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.project3 .box-2 .center .circle .roundShape .smallRoundShape{
+  height: 200px;
+  width: 200px;
+  border: none;
+  border-radius: 50%;
+  background-color: rgb(246, 165, 217);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.project3 .box-2 .center .circle .roundShape .smallRoundShape .image{
+  position: absolute;
+  top: -15%;
+
+  background-color: black;
+  background: url('./project3HeroImg-removebg-preview.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 250px;
+  width: 250px;
+  display: flex;
+  justify-content: center;
+  border-radius: 50%;
+  transform: scalex(-1);
+}
+
+.project3 .box-2 .center .myName{
+   height: 50%;
+  width: 100%;
+  position: absolute;
+   padding: 1.3rem;
+  top: 50%;
+  display: flex;
+
+}
+.project3 .box-2 .center .myName .left{
+  height: 100%;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.project3 .box-2 .center .myName .right{
+  height: 100%;
+  width: 50%;
+  display: flex;
+  justify-content: end;
+  align-items: end;
+}
+.project3 .box-2 .center .myName .right .rightContent{
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: .5rem;
+  background: url('./image-removebg-preview\ \(1\).png');
+  background-position: center -2px;
+
+}
+.borderOfRightContent{
+ height: 80px;
+  width: 80px;
+  border-radius: 50%;
+ border-top: 3px solid black;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+.project3 .box-2 .center .myName p{
+  padding-bottom: .5rem;
+  border-bottom: 3px dotted white;
+}
+
+ .project3 .box-3{
+    grid-area: box-3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3.5rem;
+    background-color: white;
+    
+ }
+ .project3 .box-4{
+    grid-area: box-4;
+    background: url('./project3_2ndHero.jpg');
+    background-position: center 2px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    filter: blur(-10px);
+ }
+ .project3 .box-4 .icon{
+  height: 50px;
+  width: 50px;
+  background: rgba(255, 255, 255,.6);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ }
+ .project3 .box-4 .icon i{
+  font-size: 1.5rem;
+ }
+ .project3 .box-5{
+    grid-area: box-5;
+    background-color: white;
+ }
+  .project3 .box-5 .container{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  .project3 .box-5 .container .top{
+    background-color: rgba(82, 230, 181, 0.822);
+    width:fit-content;
+    height: 50%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .project3 .box-5 .container .bottom{
+    background-color: rgb(148, 97, 148);
+    width: fit-content;
+    height: 50%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+  }
+ .project3 .box-6{
+    grid-area: box-6;
+    background-color: rgb(66, 60, 60);
+    color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+ }
+  .project3 .box-6 i{
+    font-size: 1rem;
+  }
+ .project3 .box-7{
+  padding: 0;
+    grid-area: box-7;
+    background-color: black;
+    display: flex;
+    overflow: hidden;
+ }
+ .project3 .box-7 .left{
+  height: 100%;
+  width: 45%;
+ }
+ .project3 .box-7 .left .image{
+  height: 100%;
+  width: 100%;
+ }
+ .project3 .box-7 .left .image img{
+  height: 100%;
+  width: 100%;
+ }
+  .project3 .box-7 .right{
+    background-color: rgb(248, 170, 34);
+    border-radius: 20px;
+    height: 100%;
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .project3 .box-7 .right .content h1{
+    font-size: 2rem;
+  }
+  .project3 .box-7 .right .content p{
+    font-weight: lighter;
+    font-size: .5rem;
+    color: rgb(32, 32, 32);
+  }
